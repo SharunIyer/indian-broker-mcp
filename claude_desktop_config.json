@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "indian-broker": {
+      "command": "C:/Tools/indian-broker-mcp/indian-broker-mcp.exe",
+      "args": []
+    }
+  }
+}
+
